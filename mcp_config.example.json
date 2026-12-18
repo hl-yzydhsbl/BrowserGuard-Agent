@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "browserguard-agent": {
+      "command": "D:/编程项目/BrowserGuard-Agent/.venv/Scripts/python.exe",
+      "args": [
+        "D:/编程项目/BrowserGuard-Agent/browser_mcp_server.py"
+      ],
+      "cwd": "D:/编程项目/BrowserGuard-Agent",
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "DEEPSEEK_API_KEY": "YOUR_DEEPSEEK_API_KEY",
+        "DEEPSEEK_BASE_URL": "https://api.deepseek.com"
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# Python 环境与缓存
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# 密钥、本机调试配置与个人简历隐私文件（绝对禁止提交至 GitHub）
+.env
+.vscode/
+.agents/
+个人简历_*.md
+个人简历_*.html
+
+# 运行时本地数据库、沙箱与日志产物
+demo_sandbox/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+debug.log
